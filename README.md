@@ -1,5 +1,4 @@
-# IT-learning-Journal
-Hi, I'm Rudy Jimenez 👋
+#Hi, I'm Rudy Jimenez 👋
 I'm an IT Services & Support Analyst with a passion for troubleshooting, learning new technologies, and helping users solve technical problems.
 
 Currently, I support healthcare applications, end-user technology, and enterprise systems while expanding my skills in:
