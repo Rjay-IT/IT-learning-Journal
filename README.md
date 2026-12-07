@@ -22,3 +22,11 @@ Active Directory Labs
 PowerShell Scripts
 Microsoft 365 Administration Labs
 Troubleshooting Documentation
+Technical Skills
+Windows 10/11
+Microsoft 365
+ServiceNow
+Hardware and Software Troubleshooting
+Incident Management
+Remote Support
+End-User Support
